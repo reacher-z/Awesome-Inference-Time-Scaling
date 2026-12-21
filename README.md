@@ -1613,6 +1613,14 @@ Entries are grouped by topic; within each topic they are listed newest-first.
 
 ### Efficient Test-Time Scaling
 
+🔹 [LEV: Thinking Fast and Deep with Looped Decision Models](https://arxiv.org/abs/2610.20951)
+- 🔗 **arXiv PDF Link:** [Paper Link](https://arxiv.org/pdf/2610.20951)
+- 💻 **Official Code:** [LEV](https://github.com/OpenLAIR/lev)
+- 👤 **Authors:** Dingjie Song, Zhiling Yan, Yuxuan Zhang, Lichao Sun
+- 🗓️ **Date:** 2026-10-14
+- 📑 **Publisher:** arXiv.org
+- 💡 **TL;DR:** Looped decision model that thinks deeper by rerunning shared layers across loop depths instead of generating tokens; an on-demand stopper saves 15%–24% compute at under one accuracy point cost.
+
 🔹 [Robust Explanatory Analysis for Structured Optimization Networks (REASON) in Learning](https://arxiv.org/abs/2610.19378)
 - 🔗 **arXiv PDF Link:** [Paper Link](https://arxiv.org/pdf/2610.19378)
 - 👤 **Authors:** Vahid Jebraeeli, Hamid Krim, Keisuke Fujii
